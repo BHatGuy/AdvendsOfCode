@@ -31,9 +31,7 @@ instructions =
   end,
   :desc
 )
-|> IO.inspect()
 |> Enum.chunk_every(2, 1, :discard)
 |> Enum.map(&Dist.distance/1)
-|> IO.inspect()
 |> Enum.sum()
 |> IO.inspect()
